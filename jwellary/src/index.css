@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 10% 97%;
+    --foreground: 30 5% 10%;
+
+    --card: 30 15% 95%;
+    --card-foreground: 30 5% 10%;
+
+    --popover: 30 10% 97%;
+    --popover-foreground: 30 5% 10%;
+
+    --primary: 38 65% 50%;
+    --primary-foreground: 30 5% 10%;
+
+    --secondary: 30 8% 90%;
+    --secondary-foreground: 30 5% 20%;
+
+    --muted: 30 8% 92%;
+    --muted-foreground: 30 5% 45%;
+
+    --accent: 38 65% 50%;
+    --accent-foreground: 30 5% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 15% 85%;
+    --input: 30 15% 85%;
+    --ring: 38 65% 50%;
+
+    --radius: 0.25rem;
+
+    --gold: 38 65% 50%;
+    --gold-light: 38 60% 70%;
+    --gold-dark: 38 70% 35%;
+    --charcoal: 30 5% 15%;
+    --cream: 38 30% 95%;
+    --warm-white: 30 20% 98%;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Outfit', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+  .text-gold-gradient {
+    background: linear-gradient(135deg, hsl(38 65% 50%), hsl(38 60% 70%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .bg-gold-gradient {
+    background: linear-gradient(135deg, hsl(38 65% 50%), hsl(38 70% 35%));
+  }
+  .bg-charcoal-gradient {
+    background: linear-gradient(135deg, hsl(30 5% 15%), hsl(30 5% 8%));
+  }
+}
